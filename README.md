@@ -145,8 +145,8 @@ Infografía de cómo podría evolucionar el sistema hacia 2035 con inteligencia 
 
 ## 🎥 Videos
 
-- **Video demostrativo de funcionalidades:** _(enlace pendiente)_
-- **Video de la visualización del futuro:** _(enlace pendiente)_
+- **Video demostrativo de funcionalidades:** https://youtu.be/6aw6047TwYo
+- **Video de la visualización del futuro:** https://youtu.be/esA5LQi-s9Q
 
 ## 👤 Autor
 
